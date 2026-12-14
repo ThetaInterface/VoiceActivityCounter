@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VoiceActivityCounter")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2db3a751942d3f3b9fea6e2b5caacf9cc23de082")]
 [assembly: System.Reflection.AssemblyProductAttribute("VoiceActivityCounter")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VoiceActivityCounter")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

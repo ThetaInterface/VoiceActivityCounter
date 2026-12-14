@@ -1,9 +1,9 @@
-﻿using System;
+﻿namespace VAC;
 
-namespace VAC;
-
-public sealed class Program {
-    public static void Main() {
-        
+public sealed class Program 
+{
+    public static void Main() 
+    {
+        App.Launch();
     }
 }

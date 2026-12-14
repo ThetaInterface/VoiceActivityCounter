@@ -1,11 +1,124 @@
 {
   "version": 3,
   "targets": {
-    "net10.0": {}
+    "net10.0": {
+      "SoundFlow/1.4.2": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/SoundFlow.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/SoundFlow.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/android-arm/native/libminiaudio.so": {
+            "assetType": "native",
+            "rid": "android-arm"
+          },
+          "runtimes/android-arm64/native/libminiaudio.so": {
+            "assetType": "native",
+            "rid": "android-arm64"
+          },
+          "runtimes/android-x64/native/libminiaudio.so": {
+            "assetType": "native",
+            "rid": "android-x64"
+          },
+          "runtimes/freebsd-arm64/native/libminiaudio.so": {
+            "assetType": "native",
+            "rid": "freebsd-arm64"
+          },
+          "runtimes/freebsd-x64/native/libminiaudio.so": {
+            "assetType": "native",
+            "rid": "freebsd-x64"
+          },
+          "runtimes/ios-arm64/native/miniaudio.framework/Info.plist": {
+            "assetType": "native",
+            "rid": "ios-arm64"
+          },
+          "runtimes/ios-arm64/native/miniaudio.framework/miniaudio": {
+            "assetType": "native",
+            "rid": "ios-arm64"
+          },
+          "runtimes/linux-arm/native/libminiaudio.so": {
+            "assetType": "native",
+            "rid": "linux-arm"
+          },
+          "runtimes/linux-arm64/native/libminiaudio.so": {
+            "assetType": "native",
+            "rid": "linux-arm64"
+          },
+          "runtimes/linux-x64/native/libminiaudio.so": {
+            "assetType": "native",
+            "rid": "linux-x64"
+          },
+          "runtimes/osx-arm64/native/libminiaudio.dylib": {
+            "assetType": "native",
+            "rid": "osx-arm64"
+          },
+          "runtimes/osx-x64/native/libminiaudio.dylib": {
+            "assetType": "native",
+            "rid": "osx-x64"
+          },
+          "runtimes/win-arm64/native/miniaudio.dll": {
+            "assetType": "native",
+            "rid": "win-arm64"
+          },
+          "runtimes/win-x64/native/miniaudio.dll": {
+            "assetType": "native",
+            "rid": "win-x64"
+          },
+          "runtimes/win-x86/native/miniaudio.dll": {
+            "assetType": "native",
+            "rid": "win-x86"
+          }
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "SoundFlow/1.4.2": {
+      "sha512": "f9rldhD+hKQ+4TsOXHpXQxZdwausqUECGKmfpUCRwhbhXSWwKSR5v5uLulTpHdT8ZQmq/58gKep/wPuO9Qd02A==",
+      "type": "package",
+      "path": "soundflow/1.4.2",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "CONTRIBUTING.md",
+        "LICENSE.md",
+        "README.md",
+        "SOUNDFLOW-THIRD-PARTY-NOTICES.txt",
+        "SoundFlow.targets",
+        "lib/net8.0/SoundFlow.dll",
+        "lib/net8.0/SoundFlow.xml",
+        "logo.png",
+        "runtimes/android-arm/native/libminiaudio.so",
+        "runtimes/android-arm64/native/libminiaudio.so",
+        "runtimes/android-x64/native/libminiaudio.so",
+        "runtimes/freebsd-arm64/native/libminiaudio.so",
+        "runtimes/freebsd-x64/native/libminiaudio.so",
+        "runtimes/ios-arm64/native/miniaudio.framework/Info.plist",
+        "runtimes/ios-arm64/native/miniaudio.framework/miniaudio",
+        "runtimes/linux-arm/native/libminiaudio.so",
+        "runtimes/linux-arm64/native/libminiaudio.so",
+        "runtimes/linux-x64/native/libminiaudio.so",
+        "runtimes/osx-arm64/native/libminiaudio.dylib",
+        "runtimes/osx-x64/native/libminiaudio.dylib",
+        "runtimes/win-arm64/native/miniaudio.dll",
+        "runtimes/win-x64/native/miniaudio.dll",
+        "runtimes/win-x86/native/miniaudio.dll",
+        "soundflow.1.4.2.nupkg.sha512",
+        "soundflow.nuspec"
+      ]
+    }
+  },
   "projectFileDependencyGroups": {
-    "net10.0": []
+    "net10.0": [
+      "SoundFlow >= 1.4.2"
+    ]
   },
   "packageFolders": {
     "/home/alpha/.nuget/packages/": {}
@@ -49,6 +162,12 @@
     "frameworks": {
       "net10.0": {
         "targetAlias": "net10.0",
+        "dependencies": {
+          "SoundFlow": {
+            "target": "Package",
+            "version": "[1.4.2, )"
+          }
+        },
         "imports": [
           "net461",
           "net462",
